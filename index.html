@@ -3,110 +3,166 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of G Akash, a computer science student and web developer.">
     <title>G Akash | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header class="hero">
+        <nav class="nav container" aria-label="Primary navigation">
+            <a class="logo" href="#">G Akash</a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
 
-    <header>
-        <div class="container">
-            <h1>G AKASH</h1>
-            <p>Computer Science Student | Web Developer</p>
+        <div class="hero-content container">
+            <div class="hero-copy">
+                <p class="eyebrow">Computer Science Student</p>
+                <h1>Building clean web experiences and practical AI projects.</h1>
+                <p class="hero-text">
+                    I am G Akash, a B.Tech Computer Science student at Karunya Institute
+                    of Technology and Sciences with an interest in web development,
+                    problem-solving, and intelligent software systems.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="resume.pdf" class="btn btn-secondary" target="_blank" rel="noopener">Resume</a>
+                </div>
+            </div>
+
+            <div class="hero-card" aria-label="Profile summary">
+                <img src="akash.png" alt="G Akash" class="profile-pic">
+                <h2>G Akash</h2>
+                <p>Web Developer</p>
+                <div class="quick-facts">
+                    <span>CGPA 8.46</span>
+                    <span>Top 13 Finalist</span>
+                    <span>Kozhikode, Kerala</span>
+                </div>
+            </div>
         </div>
     </header>
-    <header>
-    <div class="container">
-        <img src="akash.png" alt="G Akash" class="profile-pic">
 
-        <h1>G AKASH</h1>
-        <p>Computer Science Student | Web Developer</p>
-
-        <a href="#contact" class="btn">Contact Me</a>
-    </div>
-</header>
-
-    <section id="about">
-        <div class="container">
-            <h2>About Me</h2>
-            <p>
-                Dedicated Computer Science student at Karunya University with a passion
-                for learning, problem-solving, and web development. Seeking opportunities
-                to build innovative solutions and gain professional experience.
-            </p>
-        </div>
-    </section>
-
-    <section id="education">
-        <div class="container">
-            <h2>Education</h2>
-            <div class="card">
-                <h3>B.Tech Computer Science & Engineering</h3>
-                <p>Karunya Institute of Technology and Sciences</p>
-                <p>2025 - 2029 | CGPA: 8.46</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="skills">
-        <div class="container">
-            <h2>Technical Skills</h2>
-            <div class="skills-grid">
-                <span>Python</span>
-                <span>C Programming</span>
-                <span>SQL</span>
-                <span>MySQL</span>
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
-            </div>
-        </div>
-    </section>
-
-    <section id="projects">
-        <div class="container">
-            <h2>Projects</h2>
-
-            <div class="card">
-                <h3>Digital Media Forensics</h3>
+    <main>
+        <section id="about" class="section">
+            <div class="container section-grid">
+                <div>
+                    <p class="section-kicker">About</p>
+                    <h2>Focused on learning fast and building useful things.</h2>
+                </div>
                 <p>
-                    AI-powered system to detect manipulated and AI-generated images
-                    using PDE smoothing, Fourier analysis, Laplace transforms,
-                    orthonormal feature extraction, and machine learning.
+                    I enjoy turning ideas into working products, especially when the
+                    project blends strong fundamentals with a simple, usable interface.
+                    I am looking for opportunities to grow through real-world projects,
+                    internships, and collaboration.
                 </p>
             </div>
+        </section>
 
-            <div class="card">
-                <h3>AI Event Management Platform</h3>
-                <p>
-                    Intelligent event scheduling and management platform with
-                    automation, attendance tracking, and analytics.
-                </p>
+        <section id="education" class="section section-muted">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-kicker">Education</p>
+                    <h2>Academic Background</h2>
+                </div>
+                <article class="card highlight-card">
+                    <div>
+                        <h3>B.Tech Computer Science & Engineering</h3>
+                        <p>Karunya Institute of Technology and Sciences</p>
+                    </div>
+                    <div class="meta-list">
+                        <span>2025 - 2029</span>
+                        <span>CGPA 8.46</span>
+                    </div>
+                </article>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="achievements">
-        <div class="container">
-            <h2>Achievements</h2>
-            <div class="card">
-                <h3>Aurelion Hackathon</h3>
-                <p>Top 13 Finalist among participating teams.</p>
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-kicker">Skills</p>
+                    <h2>Technical Toolkit</h2>
+                </div>
+                <div class="skills-grid">
+                    <span>Python</span>
+                    <span>C Programming</span>
+                    <span>SQL</span>
+                    <span>MySQL</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="contact">
-        <div class="container">
-            <h2>Contact</h2>
-            <p>📧 gakash@karunya.edu.in</p>
-            <p>📱 +91 8891801133</p>
-            <p>📍 Kozhikode, Kerala</p>
-        </div>
-    </section>
+        <section id="projects" class="section section-muted">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-kicker">Projects</p>
+                    <h2>Selected Work</h2>
+                </div>
+                <div class="card-grid">
+                    <article class="card project-card">
+                        <span class="card-tag">AI / ML</span>
+                        <h3>Digital Media Forensics</h3>
+                        <p>
+                            AI-powered system to detect manipulated and AI-generated
+                            images using PDE smoothing, Fourier analysis, Laplace
+                            transforms, feature extraction, and machine learning.
+                        </p>
+                    </article>
+
+                    <article class="card project-card">
+                        <span class="card-tag">Web Platform</span>
+                        <h3>AI Event Management Platform</h3>
+                        <p>
+                            Intelligent event scheduling and management platform with
+                            automation, attendance tracking, and analytics for smoother
+                            event operations.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="achievements" class="section">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-kicker">Achievements</p>
+                    <h2>Recognition</h2>
+                </div>
+                <article class="card achievement-card">
+                    <div>
+                        <h3>Aurelion Hackathon</h3>
+                        <p>Selected as a Top 13 finalist among participating teams.</p>
+                    </div>
+                    <span class="achievement-badge">Top 13</span>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-section">
+            <div class="container contact-card">
+                <div>
+                    <p class="section-kicker">Contact</p>
+                    <h2>Let us build something useful.</h2>
+                    <p>Open to internships, project collaboration, and learning opportunities.</p>
+                </div>
+                <div class="contact-links">
+                    <a href="mailto:gakash@karunya.edu.in">gakash@karunya.edu.in</a>
+                    <a href="tel:+918891801133">+91 8891801133</a>
+                    <span>Kozhikode, Kerala</span>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <footer>
-        <p>© 2026 G Akash. All Rights Reserved.</p>
+        <p>Copyright 2026 G Akash. All rights reserved.</p>
     </footer>
-
 </body>
 </html>
